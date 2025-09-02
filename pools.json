@@ -1,0 +1,28 @@
+{
+    "pools": {
+        "pepe": {
+            "address": "0xA43fe16908251ee70EF74718545e4FE6C5cCEc9f",
+            "startBlock": 17046833
+        },
+        "bonk": {
+            "address": "0x403b1b747b1EFB309070436c9aC99Bf476f299ea",
+            "startBlock": 16628718
+        },
+        "maga": {
+            "address": "0xE4b8583cCB95b25737C016ac88E539D0605949e8",
+            "startBlock": 17894624
+        },
+        "floki": {
+            "address": "0xca7c2771D248dCBe09EABE0CE57A62e18dA178c0",
+            "startBlock": 14058723
+        },
+        "mog": {
+            "address": "0xc2eaB7d33d3cB97692eCB231A5D0e4A649Cb539d",
+            "startBlock": 17731591
+        },
+        "meme": {
+            "address": "0xb131f4A55907B10d1F0A50d8ab8FA09EC342cd74",
+            "startBlock": 18429439
+        }
+    }
+}
